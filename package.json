@@ -1,0 +1,29 @@
+{
+  "name": "com.example.planetarian",
+  "displayName": "Planetarian",
+  "version": "1.0.0",
+  "description": "A sample Apache Cordova application that responds to the deviceready event.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "cd react-src && npm run dev",
+    "build": "cd react-src && npm run build",
+    "run:android": "npm run build && cordova run android",
+    "run:ios": "npm run build && cordova run ios",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "ecosystem:cordova"
+  ],
+  "author": "Apache Cordova Team",
+  "license": "Apache-2.0",
+  "devDependencies": {
+    "cordova-android": "^15.0.0",
+    "cordova-ios": "^8.0.1"
+  },
+  "cordova": {
+    "platforms": [
+      "ios",
+      "android"
+    ]
+  }
+}
